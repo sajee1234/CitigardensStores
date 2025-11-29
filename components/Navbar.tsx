@@ -39,6 +39,8 @@ export const Navbar: React.FC<NavbarProps> = ({ cart, wishlist = [] }) => {
                <Calculator className="h-4 w-4" />
                AI Quote
             </Link>
+            <Link to="/contact" className={isActive('/contact')}>Contact</Link>
+            
             <div className="flex items-center gap-4 border-l border-gray-200 pl-8">
                 <Link to="/wishlist" className="relative p-2 text-gray-600 hover:text-red-500 transition-colors">
                     <Heart className={`h-6 w-6 ${wishlist.length > 0 ? 'fill-red-500 text-red-500' : ''}`} />
@@ -106,6 +108,13 @@ export const Navbar: React.FC<NavbarProps> = ({ cart, wishlist = [] }) => {
               className="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-earth-600 hover:bg-earth-50"
             >
               Urban Canopy
+            </Link>
+            <Link 
+              to="/contact" 
+              onClick={() => setIsOpen(false)}
+              className="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-earth-600 hover:bg-earth-50"
+            >
+              Contact Us
             </Link>
              <Link 
               to="/calculator" 

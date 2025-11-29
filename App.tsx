@@ -11,8 +11,10 @@ import { Checkout } from './pages/Checkout';
 import { Quotation } from './pages/Quotation';
 import { Wishlist } from './pages/Wishlist';
 import { UrbanCanopy } from './pages/UrbanCanopy';
+import { Contact } from './pages/Contact';
 import { AIChat } from './components/AIChat';
 import { Toast } from './components/Toast';
+import { FloatingSocials } from './components/FloatingSocials';
 import { Product, CartItem } from './types';
 import { X, BellRing } from 'lucide-react';
 
@@ -94,11 +96,15 @@ const App: React.FC = () => {
             <Route path="/urban-canopy" element={<UrbanCanopy />} />
             <Route path="/calculator" element={<Calculator />} />
             <Route path="/quotation" element={<Quotation />} />
+            <Route path="/contact" element={<Contact />} />
             <Route path="/cart" element={<Cart cart={cart} removeFromCart={removeFromCart} />} />
             <Route path="/checkout" element={<Checkout cart={cart} />} />
             <Route path="/wishlist" element={<Wishlist wishlist={wishlist} removeFromWishlist={removeFromWishlist} addToCart={addToCart} />} />
           </Routes>
         </main>
+        
+        {/* Floating Components */}
+        <FloatingSocials />
         
         {/* Notifications */}
         {toast && (

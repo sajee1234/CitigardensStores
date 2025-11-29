@@ -1,5 +1,6 @@
 import React from 'react';
 import { Facebook, Instagram, Twitter, Phone, Mail, MapPin } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 export const Footer: React.FC = () => {
   return (
@@ -17,9 +18,9 @@ export const Footer: React.FC = () => {
           <div>
             <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-2 text-gray-400 text-sm">
-              <li><a href="#" className="hover:text-earth-500 transition">Shop All</a></li>
-              <li><a href="#" className="hover:text-earth-500 transition">Installation Guides</a></li>
-              <li><a href="#" className="hover:text-earth-500 transition">About Us</a></li>
+              <li><Link to="/shop" className="hover:text-earth-500 transition">Shop All</Link></li>
+              <li><Link to="/urban-canopy" className="hover:text-earth-500 transition">Urban Canopy Guide</Link></li>
+              <li><Link to="/contact" className="hover:text-earth-500 transition">Contact Us</Link></li>
               <li><a href="#" className="hover:text-earth-500 transition">Shipping Policy</a></li>
             </ul>
           </div>
@@ -37,7 +38,7 @@ export const Footer: React.FC = () => {
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="h-5 w-5 text-earth-500 shrink-0" />
-                <span>support@citigarden.lk</span>
+                <a href="mailto:ahamedsajee2002@gmail.com" className="hover:text-earth-500 transition">ahamedsajee2002@gmail.com</a>
               </li>
             </ul>
           </div>
@@ -64,8 +65,19 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500 text-sm">
+        <div className="border-t border-gray-800 mt-12 pt-8 flex flex-col items-center justify-center text-center text-gray-500 text-sm gap-4">
           <p>&copy; {new Date().getFullYear()} Citigarden Stores. All rights reserved.</p>
+          
+          {/* Sajee Copy Rights Logo Section */}
+          <div className="flex items-center gap-3 px-4 py-2 bg-charcoal-800/50 rounded-full border border-gray-700/50 hover:bg-charcoal-800 hover:border-earth-600/30 transition-all duration-300 group cursor-default">
+            <div className="w-6 h-6 bg-gradient-to-br from-earth-500 to-earth-700 rounded-md flex items-center justify-center text-white font-serif font-bold text-xs shadow-sm group-hover:scale-110 transition-transform">
+              S
+            </div>
+            <div className="flex flex-col items-start leading-none">
+              <span className="text-[10px] text-gray-400 font-semibold tracking-widest uppercase group-hover:text-earth-400 transition-colors">Sajee</span>
+              <span className="text-[9px] text-gray-500 tracking-wider">COPY RIGHTS</span>
+            </div>
+          </div>
         </div>
       </div>
     </footer>
